@@ -1,0 +1,1 @@
+https://github.com/fishcoderman/fishcoderman.github.io/wiki/_new
